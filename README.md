@@ -1,6 +1,11 @@
 # HSK Anki decks (New HSK 3.0)
 
-Free Anki decks for the vocabulary of the new HSK 3.0, 2025 syllabus, levels 1 to 3. Every word has its pinyin, a meaning, Mandarin audio and an example sentence with its own audio. Many words also have an illustration.
+Free Anki decks for the vocabulary of the new HSK 3.0, 2025 syllabus, levels 1 to 3.
+
+- **Illustrations** for 622 of the 1,011 words, one simple drawing per meaning.
+- **Mandarin audio** for every word and every example sentence.
+- **An example sentence** per word, with pinyin and translation.
+- **Pinyin and meanings** in 6 languages: English, French, Spanish, Portuguese, Japanese, Korean.
 
 <!--
 TODO screenshots (Liam): one card in Anki on a computer, one on a phone, then uncomment.
