@@ -7,13 +7,10 @@ Free Anki decks for the vocabulary of the new HSK 3.0, 2025 syllabus, levels 1 t
 - **An example sentence** per word, with pinyin and translation.
 - **Pinyin and meanings** in 6 languages: English, French, Spanish, Portuguese, Japanese, Korean.
 
-<!--
-TODO screenshots (Liam): one card in Anki on a computer, one on a phone, then uncomment.
 <p>
-  <img src="docs/screenshots/hsk1-desktop.png" alt="An HSK 1 card in Anki on a computer" width="560">
-  <img src="docs/screenshots/hsk1-mobile.png" alt="The same card in AnkiDroid" width="220">
+  <img src="docs/screenshots/hsk1-desktop.png" alt="The answer side of the HSK 1 card for 蛋糕 (cake) in Anki on a computer: pinyin, meaning, illustration and example sentence" width="560">
+  <img src="docs/screenshots/hsk1-mobile.png" alt="The same card in AnkiMobile on an iPhone" width="259">
 </p>
--->
 
 ## The decks
 
