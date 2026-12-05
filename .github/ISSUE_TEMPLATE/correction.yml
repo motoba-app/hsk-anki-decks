@@ -1,0 +1,82 @@
+name: Correction
+description: Report a wrong word, pinyin, meaning, translation, sentence, audio or illustration.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping fix the decks. One word per issue makes fixes easier to track.
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      options:
+        - HSK 1
+        - HSK 2
+        - HSK 3
+    validations:
+      required: true
+  - type: input
+    id: word
+    attributes:
+      label: Word
+      description: The word as it appears on the card, in Chinese characters.
+      placeholder: 爱
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: Field
+      options:
+        - Word (simplified characters)
+        - Traditional characters
+        - Pinyin
+        - Meaning
+        - Example sentence
+        - Sentence pinyin
+        - Sentence translation
+        - Theme
+        - Word audio
+        - Sentence audio
+        - Illustration
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language of the meaning or translation
+      description: Only if the field is a meaning or a sentence translation.
+      options:
+        - Not applicable
+        - English
+        - French
+        - Spanish
+        - Portuguese
+        - Japanese
+        - Korean
+    validations:
+      required: false
+  - type: textarea
+    id: current
+    attributes:
+      label: Current value
+      description: What the card says now.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed value
+      description: What it should say.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A dictionary, a textbook, a link, or "native speaker". Optional, but it helps.
+    validations:
+      required: false

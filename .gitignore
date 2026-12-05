@@ -1,0 +1,10 @@
+# Deck files go to Releases, never into git history.
+*.apkg
+*.mp3
+*.ogg
+*.webp
+*.png
+*.jpg
+!docs/screenshots/*.png
+!docs/screenshots/*.jpg
+.DS_Store

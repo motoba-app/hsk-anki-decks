@@ -1,0 +1,76 @@
+HSK Anki decks by Motoba
+Copyright (c) 2026 Motoba (https://motoba.app)
+
+This repository and the Anki decks (.apkg files) published in its Releases
+contain different kinds of material. They are not all under the same terms.
+
+
+1. Text and illustrations: CC BY-NC-SA 4.0
+------------------------------------------
+
+The following material is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License
+(CC BY-NC-SA 4.0):
+
+  - the words, pinyin, meanings, themes, example sentences, sentence pinyin
+    and translations, in the decks and in the word lists (lists/*.csv);
+  - the illustrations in the decks.
+
+In short, you may share and adapt this material for non-commercial purposes,
+as long as you give credit to Motoba, indicate if you made changes, and
+share your adaptations under the same license. This summary does not replace
+the license. The full legal text is in LICENSE-CC-BY-NC-SA-4.0.txt and at
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Suggested credit:
+  HSK Anki decks by Motoba (https://motoba.app), CC BY-NC-SA 4.0
+
+The illustrations were made with the help of an AI image model
+(Microsoft MAI-Image).
+
+
+2. Audio: not under Creative Commons
+------------------------------------
+
+The audio files in the decks (the MP3 recordings of the words and of the
+example sentences) were generated with ElevenLabs. They are NOT covered by
+the Creative Commons license above, or by any other open license.
+
+You may use the audio only to study with the deck, for your own personal,
+non-commercial use.
+
+You may not:
+
+  - extract the audio files, or distribute them separately from the deck;
+  - reuse the audio in any other work, product or service;
+  - use the audio, in whole or in part, to train, fine-tune or evaluate any
+    artificial intelligence or machine learning model, or include it in any
+    dataset.
+
+These terms stay with the audio wherever the deck goes. If you pass the deck
+on, the person who receives it is bound by the same terms, and you may not
+offer the audio under any terms that are more permissive than these.
+
+All rights in the audio not expressly granted here are reserved.
+
+
+3. The HSK word list
+--------------------
+
+The selection of words follows the official New HSK 3.0 syllabus (2025).
+A list of exam words is a public fact; this license does not claim it.
+No data from CC-CEDICT is used.
+
+This project is not affiliated with the organisers of the HSK exam.
+
+
+4. Font
+-------
+
+The card template loads the Instrument Sans font (embedded in the decks as
+_motoba-sans.woff2), Copyright 2022 The Instrument Sans Project Authors,
+licensed under the SIL Open Font License, Version 1.1. See
+LICENSE-OFL-InstrumentSans.txt.
+
+
+Questions about these terms: support@motoba.app
