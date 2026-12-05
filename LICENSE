@@ -14,7 +14,8 @@ Attribution-NonCommercial-ShareAlike 4.0 International License
 
   - the words, pinyin, meanings, themes, example sentences, sentence pinyin
     and translations, in the decks and in the word lists (lists/*.csv);
-  - the illustrations in the decks.
+  - the illustrations in the decks;
+  - the card templates and their styling (HTML and CSS of the note type).
 
 In short, you may share and adapt this material for non-commercial purposes,
 as long as you give credit to Motoba, indicate if you made changes, and
@@ -47,6 +48,10 @@ You may not:
     artificial intelligence or machine learning model, or include it in any
     dataset.
 
+You may keep the audio in an adapted version of the deck (for example with
+edited meanings or extra fields), as long as the audio files stay inside the
+deck, unchanged, and under these same terms.
+
 These terms stay with the audio wherever the deck goes. If you pass the deck
 on, the person who receives it is bound by the same terms, and you may not
 offer the audio under any terms that are more permissive than these.
@@ -70,7 +75,8 @@ This project is not affiliated with the organisers of the HSK exam.
 The card template loads the Instrument Sans font (embedded in the decks as
 _motoba-sans.woff2), Copyright 2022 The Instrument Sans Project Authors,
 licensed under the SIL Open Font License, Version 1.1. See
-LICENSE-OFL-InstrumentSans.txt.
+LICENSE-OFL-InstrumentSans.txt (also attached to each release). The decks
+carry the same notice in a comment at the top of the card styling.
 
 
 Questions about these terms: support@motoba.app
